@@ -1,0 +1,750 @@
+{
+  "period_start": "2026-11-21",
+  "period_end": "2026-11-27",
+  "generated_at": "2026-11-27T23:55:51.790Z",
+  "provider": "rules_fallback",
+  "generation_diagnostics": {
+    "requested_provider": "gemini",
+    "provider_used": "rules_fallback",
+    "status": "fallback",
+    "model": "gemini-2.5-flash",
+    "attempts": 1,
+    "failure_category": "client_error",
+    "http_status": 404
+  },
+  "signals": [
+    {
+      "id": "signal_001",
+      "title": "Data",
+      "summary": "Data appears across recent links mostly through Governance or assurance, Guidance or standards and Capability or workforce activity in Local government and Public service reform.",
+      "primary_topic": "Data",
+      "related_topics": [
+        "Local government",
+        "Transformation",
+        "Procurement"
+      ],
+      "top_activity_types": [
+        "Governance or assurance",
+        "Guidance or standards",
+        "Capability or workforce"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Public service reform"
+      ],
+      "link_count": 32,
+      "source_count": 3,
+      "organisation_count": 3,
+      "links": [
+        {
+          "id": "34e3e98e5f0aa343",
+          "title": "DWP halts online services following ‘cyber incident’",
+          "url": "https://www.publictechnology.net/2026/11/27/news/dwp-halts-online-services-following-cyber-incident/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "c66682cc004ccc1c",
+          "title": "DWP incident is latest cyber attack to hit UK public services",
+          "url": "http://www.ukauthority.com/articles/dwp-incident-is-latest-cyber-attack-to-hit-uk-public-services",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "5e9de6157a628eee",
+          "title": "How can councils use technology to deliver true transformation and savings?",
+          "url": "http://www.ukauthority.com/articles/how-can-councils-use-technology-to-deliver-true-transformation-and-savings",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "2242c2fcb99de567",
+          "title": "Home Office failed to keep data safe in border platform launch",
+          "url": "http://www.ukauthority.com/articles/home-office-failed-to-keep-data-safe-in-border-platform-launch",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "42e90a68df17ebed",
+          "title": "Ealing Occupational Therapy team boosted by Emma",
+          "url": "http://www.ukauthority.com/articles/ealing-occupational-therapy-team-boosted-by-emma",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "ac47e8ed56af9cc4",
+          "title": "Capital’s new museum selects start up workforce tool",
+          "url": "http://www.ukauthority.com/articles/capital-s-new-museum-selects-start-up-workforce-tool",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "673615cb9b76660f",
+          "title": "Defra award trade applications deal to Capgemini",
+          "url": "http://www.ukauthority.com/articles/defra-award-trade-applications-deal-to-capgemini",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "4846f1a902d26c50",
+          "title": "Ministers launch independent review into culture at ICO",
+          "url": "https://www.publictechnology.net/2026/11/27/employment/ministers-launch-independent-review-into-culture-at-ico/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "dc5182166525175c",
+          "title": "Military chiefs warn over AI attacks on legacy systems",
+          "url": "https://www.publictechnology.net/2026/11/27/defence-and-security/military-chiefs-warn-over-ai-attacks-on-legacy-systems/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "f99159b7f457a7a3",
+          "title": "DWP adds £50m to Microsoft licensing deal to support ‘continued digital transformation’",
+          "url": "https://www.publictechnology.net/2026/11/26/society-and-welfare/dwp-adds-50m-to-microsoft-licensing-deal-to-support-continued-digital-transformation/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "1ac3ce7fd35e030e",
+          "title": "GDS working on update to cross-government data standards",
+          "url": "https://www.publictechnology.net/2026/11/26/science-technology-and-research/gds-working-on-update-to-cross-government-data-standards/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "5b505e59aef1707d",
+          "title": "Government sends AI engineers to Liverpool to help tackle NEET crisis",
+          "url": "https://www.publictechnology.net/2026/11/26/communities-housing-and-planning/government-sends-ai-engineers-to-liverpool-to-help-tackle-neet-crisis/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "d44eb52f2ebba65b",
+          "title": "Broadband social tariffs reach half a million households",
+          "url": "http://www.ukauthority.com/articles/broadband-social-tariffs-reach-half-a-million-households",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "72436a0654936d44",
+          "title": "Online push for views on Scottish local government reform",
+          "url": "http://www.ukauthority.com/articles/online-push-for-views-on-scottish-local-government-reform",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "1a73158e589a49e9",
+          "title": "GOSH adds agentic research to AWS partnership",
+          "url": "http://www.ukauthority.com/articles/gosh-adds-agentic-research-to-aws-partnership",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "80c9c7957b239806",
+          "title": "NCSC preps security badge for managed services and issues supply-chain warning",
+          "url": "https://www.publictechnology.net/2026/11/25/defence-and-security/ncsc-preps-security-badge-for-managed-services-and-issues-supply-chain-warning/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "6471b5f9f3b45e24",
+          "title": "Could your idea transform public services? One civil servant&#039;s winning idea",
+          "url": "https://cddo.blog.gov.uk/2026/11/25/could-your-idea-transform-public-services-one-civil-servants-winning-idea/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "59dd6bdcec64587d",
+          "title": "Responsible AI charter and policy template for local authorities",
+          "url": "http://www.ukauthority.com/articles/responsible-ai-charter-and-policy-template-for-local-authorities",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "e8f744c9cd1525e0",
+          "title": "Secure digital mailbox delivered to Scotland",
+          "url": "http://www.ukauthority.com/articles/secure-digital-mailbox-delivered-to-scotland",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "71c0bd7f29b43ca3",
+          "title": "Government AI engineers to work with Liverpool City Region to support young jobseekers",
+          "url": "http://www.ukauthority.com/articles/government-ai-engineers-to-work-with-liverpool-city-region-to-support-young-jobseekers",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "a38a90c53f22368f",
+          "title": "Richmond and Wandsworth extend Gloria partnership",
+          "url": "http://www.ukauthority.com/articles/richmond-and-wandsworth-extend-gloria-partnership",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "63879b6838fc7503",
+          "title": "Ofqual preps plan to revamp English and history coursework to tackle AI risks",
+          "url": "https://www.publictechnology.net/2026/11/25/education-and-skills/ofqual-preps-plan-to-revamp-english-and-history-coursework-to-tackle-ai-risks/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "6c5068e432977025",
+          "title": "Government ‘complacent and underprepared’ for cyberattacks and other resilience risks, report finds",
+          "url": "https://www.publictechnology.net/2026/11/25/defence-and-security/government-complacent-and-underprepared-for-cyberattacks-and-other-resilience-risks-report-finds/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "691fb5e112015ee8",
+          "title": "HMRC formalises summer 2028 targets for closing Fujitsu datacentres and cutting legacy risks",
+          "url": "https://www.publictechnology.net/2026/11/24/economics-and-finance/hmrc-formalises-summer-2028-targets-for-closing-fujitsu-datacentres-and-cutting-legacy-risks/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "6f21a385a1dbf7d8",
+          "title": "Social care use of AI guidance released",
+          "url": "http://www.ukauthority.com/articles/social-care-use-of-ai-guidance-released",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "518ffbe20e0a0a11",
+          "title": "Mygov.scot goes mobile",
+          "url": "http://www.ukauthority.com/articles/mygovscot-goes-mobile",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "d16a4889f1c85f51",
+          "title": "Companies House reports strong uptake of mandatory ID verification",
+          "url": "http://www.ukauthority.com/articles/companies-house-reports-strong-uptake-of-mandatory-id-verification",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "15d78a144f7a3010",
+          "title": "Portasana implemented for Black Country patient engagement",
+          "url": "http://www.ukauthority.com/articles/portasana-implemented-for-black-country-patient-engagement",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "15c9b3ca92f4b113",
+          "title": "Welsh local authorities launch AI lab",
+          "url": "http://www.ukauthority.com/articles/welsh-local-authorities-launch-ai-lab",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "b06c305317f4eaff",
+          "title": "Government and cyber industry protect UK refrigerators",
+          "url": "http://www.ukauthority.com/articles/government-and-cyber-industry-protect-uk-refrigerators",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "f3a64be9fd2a068e",
+          "title": "DfE develop school choice digital service",
+          "url": "http://www.ukauthority.com/articles/dfe-develop-school-choice-digital-service",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "5c70139908f5e2d9",
+          "title": "Second military satellite blasts off",
+          "url": "http://www.ukauthority.com/articles/second-military-satellite-blasts-off",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_002",
+      "title": "Local government",
+      "summary": "Local government appears across recent links mostly through Guidance or standards, Capability or workforce and Community discussion activity in Local government and Public service reform.",
+      "primary_topic": "Local government",
+      "related_topics": [
+        "Data",
+        "Transformation",
+        "Workforce and capability"
+      ],
+      "top_activity_types": [
+        "Guidance or standards",
+        "Capability or workforce",
+        "Community discussion"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Public service reform"
+      ],
+      "link_count": 24,
+      "source_count": 4,
+      "organisation_count": 4,
+      "links": [
+        {
+          "id": "c66682cc004ccc1c",
+          "title": "DWP incident is latest cyber attack to hit UK public services",
+          "url": "http://www.ukauthority.com/articles/dwp-incident-is-latest-cyber-attack-to-hit-uk-public-services",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "5e9de6157a628eee",
+          "title": "How can councils use technology to deliver true transformation and savings?",
+          "url": "http://www.ukauthority.com/articles/how-can-councils-use-technology-to-deliver-true-transformation-and-savings",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "2242c2fcb99de567",
+          "title": "Home Office failed to keep data safe in border platform launch",
+          "url": "http://www.ukauthority.com/articles/home-office-failed-to-keep-data-safe-in-border-platform-launch",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "42e90a68df17ebed",
+          "title": "Ealing Occupational Therapy team boosted by Emma",
+          "url": "http://www.ukauthority.com/articles/ealing-occupational-therapy-team-boosted-by-emma",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "ac47e8ed56af9cc4",
+          "title": "Capital’s new museum selects start up workforce tool",
+          "url": "http://www.ukauthority.com/articles/capital-s-new-museum-selects-start-up-workforce-tool",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "673615cb9b76660f",
+          "title": "Defra award trade applications deal to Capgemini",
+          "url": "http://www.ukauthority.com/articles/defra-award-trade-applications-deal-to-capgemini",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "d44eb52f2ebba65b",
+          "title": "Broadband social tariffs reach half a million households",
+          "url": "http://www.ukauthority.com/articles/broadband-social-tariffs-reach-half-a-million-households",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "72436a0654936d44",
+          "title": "Online push for views on Scottish local government reform",
+          "url": "http://www.ukauthority.com/articles/online-push-for-views-on-scottish-local-government-reform",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "1a73158e589a49e9",
+          "title": "GOSH adds agentic research to AWS partnership",
+          "url": "http://www.ukauthority.com/articles/gosh-adds-agentic-research-to-aws-partnership",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "59dd6bdcec64587d",
+          "title": "Responsible AI charter and policy template for local authorities",
+          "url": "http://www.ukauthority.com/articles/responsible-ai-charter-and-policy-template-for-local-authorities",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "e8f744c9cd1525e0",
+          "title": "Secure digital mailbox delivered to Scotland",
+          "url": "http://www.ukauthority.com/articles/secure-digital-mailbox-delivered-to-scotland",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "71c0bd7f29b43ca3",
+          "title": "Government AI engineers to work with Liverpool City Region to support young jobseekers",
+          "url": "http://www.ukauthority.com/articles/government-ai-engineers-to-work-with-liverpool-city-region-to-support-young-jobseekers",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "a38a90c53f22368f",
+          "title": "Richmond and Wandsworth extend Gloria partnership",
+          "url": "http://www.ukauthority.com/articles/richmond-and-wandsworth-extend-gloria-partnership",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "6c5ecbdc210d3b0c",
+          "title": "Digital Regions Summit: shape the future of digital devolution",
+          "url": "https://gds.blog.gov.uk/2026/11/24/digital-regions-summit-shape-the-future-of-digital-devolution/",
+          "source": "Government Digital Service Blog",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "dd50073027a68e97",
+          "title": "Two years on: from bringing technology home to transforming how we work",
+          "url": "https://luton.localgov.blog/2026/11/24/two-years-on-from-bringing-technology-home-to-transforming-how-we-work/",
+          "source": "Digital Luton",
+          "published_at": "2026-11-24",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "6f21a385a1dbf7d8",
+          "title": "Social care use of AI guidance released",
+          "url": "http://www.ukauthority.com/articles/social-care-use-of-ai-guidance-released",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "518ffbe20e0a0a11",
+          "title": "Mygov.scot goes mobile",
+          "url": "http://www.ukauthority.com/articles/mygovscot-goes-mobile",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "d16a4889f1c85f51",
+          "title": "Companies House reports strong uptake of mandatory ID verification",
+          "url": "http://www.ukauthority.com/articles/companies-house-reports-strong-uptake-of-mandatory-id-verification",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "15d78a144f7a3010",
+          "title": "Portasana implemented for Black Country patient engagement",
+          "url": "http://www.ukauthority.com/articles/portasana-implemented-for-black-country-patient-engagement",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "1b6320fd5a456ece",
+          "title": "Is Artificial Intelligence undermining Freedom of Information?",
+          "url": "https://www.mysociety.org/2026/11/23/is-artificial-intelligence-undermining-freedom-of-information/",
+          "source": "mySociety",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "15c9b3ca92f4b113",
+          "title": "Welsh local authorities launch AI lab",
+          "url": "http://www.ukauthority.com/articles/welsh-local-authorities-launch-ai-lab",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "b06c305317f4eaff",
+          "title": "Government and cyber industry protect UK refrigerators",
+          "url": "http://www.ukauthority.com/articles/government-and-cyber-industry-protect-uk-refrigerators",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "f3a64be9fd2a068e",
+          "title": "DfE develop school choice digital service",
+          "url": "http://www.ukauthority.com/articles/dfe-develop-school-choice-digital-service",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "5c70139908f5e2d9",
+          "title": "Second military satellite blasts off",
+          "url": "http://www.ukauthority.com/articles/second-military-satellite-blasts-off",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_003",
+      "title": "Workforce and capability",
+      "summary": "Workforce and capability appears across recent links mostly through Capability or workforce, Community discussion and Governance or assurance activity in Standards and assurance and Service delivery.",
+      "primary_topic": "Workforce and capability",
+      "related_topics": [
+        "AI and automation",
+        "Data",
+        "Governance"
+      ],
+      "top_activity_types": [
+        "Capability or workforce",
+        "Community discussion",
+        "Governance or assurance"
+      ],
+      "top_contexts": [
+        "Standards and assurance",
+        "Service delivery"
+      ],
+      "link_count": 8,
+      "source_count": 7,
+      "organisation_count": 7,
+      "links": [
+        {
+          "id": "01980d56dddc8f85",
+          "title": "Shaping the industry through independent reproduction of results within our companies",
+          "url": "https://lethain.com/independent-reproduction-of-results/",
+          "source": "Will Larson",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "ac47e8ed56af9cc4",
+          "title": "Capital’s new museum selects start up workforce tool",
+          "url": "http://www.ukauthority.com/articles/capital-s-new-museum-selects-start-up-workforce-tool",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "6471b5f9f3b45e24",
+          "title": "Could your idea transform public services? One civil servant&#039;s winning idea",
+          "url": "https://cddo.blog.gov.uk/2026/11/25/could-your-idea-transform-public-services-one-civil-servants-winning-idea/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "63879b6838fc7503",
+          "title": "Ofqual preps plan to revamp English and history coursework to tackle AI risks",
+          "url": "https://www.publictechnology.net/2026/11/25/education-and-skills/ofqual-preps-plan-to-revamp-english-and-history-coursework-to-tackle-ai-risks/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "dd50073027a68e97",
+          "title": "Two years on: from bringing technology home to transforming how we work",
+          "url": "https://luton.localgov.blog/2026/11/24/two-years-on-from-bringing-technology-home-to-transforming-how-we-work/",
+          "source": "Digital Luton",
+          "published_at": "2026-11-24",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "286ade59c8496aa6",
+          "title": "Jev Is All You Need? The Advent of Decision Models by James Strong",
+          "url": "https://blog.scottlogic.com/2026/11/24/jev-is-all-you-need-the-advent-of-decision-models.html",
+          "source": "Scott Logic Blog",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "d142aae213abbbfe",
+          "title": "AI and trust in relational public services",
+          "url": "https://connectedbydata.org/blog/2026/11/23/ai-trust-relational-services",
+          "source": "Connected by Data",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "2346d5c96b540a34",
+          "title": "Shipping 100+ PRs to production in a week",
+          "url": "https://lethain.com/passing-100-prs-in-a-week/",
+          "source": "Will Larson",
+          "published_at": "2026-11-22"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_004",
+      "title": "Transformation",
+      "summary": "Transformation appears across recent links mostly through Capability or workforce, Community discussion and Guidance or standards activity in Public service reform and Central government.",
+      "primary_topic": "Transformation",
+      "related_topics": [
+        "Data",
+        "Local government",
+        "AI and automation"
+      ],
+      "top_activity_types": [
+        "Capability or workforce",
+        "Community discussion",
+        "Guidance or standards"
+      ],
+      "top_contexts": [
+        "Public service reform",
+        "Central government"
+      ],
+      "link_count": 7,
+      "source_count": 6,
+      "organisation_count": 6,
+      "links": [
+        {
+          "id": "5e9de6157a628eee",
+          "title": "How can councils use technology to deliver true transformation and savings?",
+          "url": "http://www.ukauthority.com/articles/how-can-councils-use-technology-to-deliver-true-transformation-and-savings",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "f99159b7f457a7a3",
+          "title": "DWP adds £50m to Microsoft licensing deal to support ‘continued digital transformation’",
+          "url": "https://www.publictechnology.net/2026/11/26/society-and-welfare/dwp-adds-50m-to-microsoft-licensing-deal-to-support-continued-digital-transformation/",
+          "source": "PublicTechnology",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "72436a0654936d44",
+          "title": "Online push for views on Scottish local government reform",
+          "url": "http://www.ukauthority.com/articles/online-push-for-views-on-scottish-local-government-reform",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-26"
+        },
+        {
+          "id": "6471b5f9f3b45e24",
+          "title": "Could your idea transform public services? One civil servant&#039;s winning idea",
+          "url": "https://cddo.blog.gov.uk/2026/11/25/could-your-idea-transform-public-services-one-civil-servants-winning-idea/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "6c5ecbdc210d3b0c",
+          "title": "Digital Regions Summit: shape the future of digital devolution",
+          "url": "https://gds.blog.gov.uk/2026/11/24/digital-regions-summit-shape-the-future-of-digital-devolution/",
+          "source": "Government Digital Service Blog",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "286ade59c8496aa6",
+          "title": "Jev Is All You Need? The Advent of Decision Models by James Strong",
+          "url": "https://blog.scottlogic.com/2026/11/24/jev-is-all-you-need-the-advent-of-decision-models.html",
+          "source": "Scott Logic Blog",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "cf4bf2ad1a753e00",
+          "title": "UKCharityCamp 26: what we talked about, and why it matters",
+          "url": "https://www.dxw.com/2026/11/ukcharitycamp-26-what-we-talked-about-and-why-it-matters/",
+          "source": "dxw",
+          "published_at": "2026-11-23"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_005",
+      "title": "Service design",
+      "summary": "Service design appears across recent links mostly through Community discussion, Capability or workforce and Governance or assurance activity in Service delivery and Professional practice.",
+      "primary_topic": "Service design",
+      "related_topics": [
+        "Accessibility",
+        "AI and automation",
+        "Content design"
+      ],
+      "top_activity_types": [
+        "Community discussion",
+        "Capability or workforce",
+        "Governance or assurance"
+      ],
+      "top_contexts": [
+        "Service delivery",
+        "Professional practice"
+      ],
+      "link_count": 6,
+      "source_count": 6,
+      "organisation_count": 6,
+      "links": [
+        {
+          "id": "6471b5f9f3b45e24",
+          "title": "Could your idea transform public services? One civil servant&#039;s winning idea",
+          "url": "https://cddo.blog.gov.uk/2026/11/25/could-your-idea-transform-public-services-one-civil-servants-winning-idea/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "8864f215b0c8e2d2",
+          "title": "Stuck on a train",
+          "url": "https://www.benjystanton.co.uk/blog/stuck-on-a-train/",
+          "source": "Benjy Stanton",
+          "published_at": "2026-11-24",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "cf4bf2ad1a753e00",
+          "title": "UKCharityCamp 26: what we talked about, and why it matters",
+          "url": "https://www.dxw.com/2026/11/ukcharitycamp-26-what-we-talked-about-and-why-it-matters/",
+          "source": "dxw",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "e244b79b9df02685",
+          "title": "From flood risk to action: helping people take the next step",
+          "url": "https://defradigital.blog.gov.uk/2026/11/23/from-flood-risk-to-action-helping-people-take-the-next-step/",
+          "source": "Defra digital, data, technology and security",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "f3a64be9fd2a068e",
+          "title": "DfE develop school choice digital service",
+          "url": "http://www.ukauthority.com/articles/dfe-develop-school-choice-digital-service",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "d142aae213abbbfe",
+          "title": "AI and trust in relational public services",
+          "url": "https://connectedbydata.org/blog/2026/11/23/ai-trust-relational-services",
+          "source": "Connected by Data",
+          "published_at": "2026-11-23"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_006",
+      "title": "AI and automation",
+      "summary": "AI and automation appears across recent links mostly through Capability or workforce, Guidance or standards and Community discussion activity in Standards and assurance and Cross-government platforms.",
+      "primary_topic": "AI and automation",
+      "related_topics": [
+        "Workforce and capability",
+        "Governance",
+        "Service design"
+      ],
+      "top_activity_types": [
+        "Capability or workforce",
+        "Guidance or standards",
+        "Community discussion"
+      ],
+      "top_contexts": [
+        "Standards and assurance",
+        "Cross-government platforms"
+      ],
+      "link_count": 5,
+      "source_count": 5,
+      "organisation_count": 5,
+      "links": [
+        {
+          "id": "01980d56dddc8f85",
+          "title": "Shaping the industry through independent reproduction of results within our companies",
+          "url": "https://lethain.com/independent-reproduction-of-results/",
+          "source": "Will Larson",
+          "published_at": "2026-11-27"
+        },
+        {
+          "id": "6471b5f9f3b45e24",
+          "title": "Could your idea transform public services? One civil servant&#039;s winning idea",
+          "url": "https://cddo.blog.gov.uk/2026/11/25/could-your-idea-transform-public-services-one-civil-servants-winning-idea/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-11-25"
+        },
+        {
+          "id": "286ade59c8496aa6",
+          "title": "Jev Is All You Need? The Advent of Decision Models by James Strong",
+          "url": "https://blog.scottlogic.com/2026/11/24/jev-is-all-you-need-the-advent-of-decision-models.html",
+          "source": "Scott Logic Blog",
+          "published_at": "2026-11-24"
+        },
+        {
+          "id": "1b6320fd5a456ece",
+          "title": "Is Artificial Intelligence undermining Freedom of Information?",
+          "url": "https://www.mysociety.org/2026/11/23/is-artificial-intelligence-undermining-freedom-of-information/",
+          "source": "mySociety",
+          "published_at": "2026-11-23"
+        },
+        {
+          "id": "d142aae213abbbfe",
+          "title": "AI and trust in relational public services",
+          "url": "https://connectedbydata.org/blog/2026/11/23/ai-trust-relational-services",
+          "source": "Connected by Data",
+          "published_at": "2026-11-23"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    }
+  ]
+}
