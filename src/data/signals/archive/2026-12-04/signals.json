@@ -1,0 +1,830 @@
+{
+  "period_start": "2026-11-28",
+  "period_end": "2026-12-04",
+  "generated_at": "2026-12-04T23:00:51.423Z",
+  "provider": "rules_fallback",
+  "generation_diagnostics": {
+    "requested_provider": "gemini",
+    "provider_used": "rules_fallback",
+    "status": "fallback",
+    "model": "gemini-2.5-flash",
+    "attempts": 1,
+    "failure_category": "client_error",
+    "http_status": 404
+  },
+  "signals": [
+    {
+      "id": "signal_001",
+      "title": "Data",
+      "summary": "Data appears across recent links mostly through Procurement or market activity, Capability or workforce and Governance or assurance activity in Local government and Central government.",
+      "primary_topic": "Data",
+      "related_topics": [
+        "Local government",
+        "Procurement",
+        "Security"
+      ],
+      "top_activity_types": [
+        "Procurement or market activity",
+        "Capability or workforce",
+        "Governance or assurance"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Central government"
+      ],
+      "link_count": 34,
+      "source_count": 3,
+      "organisation_count": 3,
+      "links": [
+        {
+          "id": "b3d159b9624c7d9e",
+          "title": "Academia faces threat from post-quantum cryptography",
+          "url": "https://www.ukauthority.com/articles/academia-faces-threat-from-post-quantum-cryptography",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "91e9549331330804",
+          "title": "Ransom payments banned",
+          "url": "https://www.ukauthority.com/articles/ransom-payments-banned",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "10d348666e705716",
+          "title": "DVLA hackathon to introduce young people to digital careers",
+          "url": "https://www.ukauthority.com/articles/dvla-hackathon-to-introduce-young-people-to-digital-careers",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "a36a7773591bd3eb",
+          "title": "Wales’ Hwb reboot goes live",
+          "url": "https://www.ukauthority.com/articles/wales-hwb-reboot-goes-live",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "c5faac1cc6ab10bf",
+          "title": "Project to explore how data brokers can ‘enable government to lawfully access’ social and search info",
+          "url": "https://www.publictechnology.net/2026/12/04/society-and-welfare/project-to-explore-how-data-brokers-can-enable-government-to-lawfully-access-social-and-search-info/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "28a8f332e298d99e",
+          "title": "MoJ admits spending £206k on social media influencers",
+          "url": "https://www.publictechnology.net/2026/12/04/public-order-justice-and-rights/moj-admits-spending-206k-on-social-media-influencers/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "e421ff4b3c800fdd",
+          "title": "Top Cabinet Office official to explore potential of fintech tools",
+          "url": "https://www.publictechnology.net/2026/12/04/economics-and-finance/top-cabinet-office-official-to-explore-potential-of-fintech-tools/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "c16fc446a3869880",
+          "title": "Quantum threat to logins and signatures needs planning now",
+          "url": "https://www.ukauthority.com/articles/quantum-threat-to-logins-and-signatures-needs-planning-now",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "69006309b42e603b",
+          "title": "Home Office research assesses quantum threat",
+          "url": "https://www.ukauthority.com/articles/home-office-research-assesses-quantum-threat",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "c3e7a133950a7ec0",
+          "title": "EDITH AI breast screening trial underway",
+          "url": "https://www.ukauthority.com/articles/edith-ai-breast-screening-trial-underway",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "70861697c1a7f7b3",
+          "title": "Data in government team outlines AI readiness preparation",
+          "url": "https://www.ukauthority.com/articles/data-in-government-team-outlines-ai-readiness-preparation",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "c7dfaa8bfedbec6a",
+          "title": "Echocardiography request process digitised in Wrightington, Wigan and Leigh",
+          "url": "https://www.ukauthority.com/articles/echocardiography-request-process-digitised-in-wrightington-wigan-and-leigh",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "ce43f68496a97737",
+          "title": "MoJ reveals use of ‘reoffending predictor’ AI tools across justice system",
+          "url": "https://www.publictechnology.net/2026/12/03/public-order-justice-and-rights/moj-reveals-use-of-reoffending-predictor-ai-tools-across-justice-system/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "5a1111ef69a38d21",
+          "title": "Intellectual Property Office lifts lid on AI usage",
+          "url": "https://www.publictechnology.net/2026/12/03/business-and-industry/intellectual-property-office-lifts-lid-on-ai-usage/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "d5b5dabf8b7ee2c7",
+          "title": "Top finance execs retain AI advocacy roles",
+          "url": "https://www.publictechnology.net/2026/12/03/economics-and-finance/top-finance-execs-retain-ai-advocacy-roles/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "41196301cbc79c1d",
+          "title": "PM launches new AI Cabinet Committee to protect UK citizens",
+          "url": "https://www.ukauthority.com/articles/pm-launches-new-ai-cabinet-committee-to-protect-uk-citizens",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "c1a35dddf22eddf7",
+          "title": "Catch Up: Resilience & Cyber4Good 2026",
+          "url": "https://www.ukauthority.com/articles/catch-up-resilience-cyber4good-2026",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "205eba6d1025ebea",
+          "title": "Home Office forced to reveal Fujitsu contract by FoI",
+          "url": "https://www.ukauthority.com/articles/home-office-forced-to-reveal-fujitsu-contract-by-foi",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "3d30c6d030a41ccd",
+          "title": "Equifax win DSIT One Login deal",
+          "url": "https://www.ukauthority.com/articles/equifax-win-dsit-one-login-deal",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "272c9e5414093bf4",
+          "title": "Oxfordshire and Esri lead planning hub",
+          "url": "https://www.ukauthority.com/articles/oxfordshire-and-esri-lead-planning-hub",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "91e0e6dc2e493ae9",
+          "title": "LAA projects compensation costs of up to £180m after cyberattack",
+          "url": "https://www.publictechnology.net/2026/12/02/public-order-justice-and-rights/laa-projects-compensation-costs-of-up-to-180m-after-cyberattack/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "f10f36a211fbb9e6",
+          "title": "GDS seeks new director of GOV.UK and publishing",
+          "url": "https://www.publictechnology.net/2026/12/02/education-and-skills/gds-seeks-new-director-of-gov-uk-and-publishing/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "0535234fc2015f6e",
+          "title": "Ministers ‘more satisfied’ with Capita’s efforts to fix pensions backlog",
+          "url": "https://www.publictechnology.net/2026/12/02/education-and-skills/ministers-more-satisfied-with-capitas-efforts-to-fix-pensions-backlog/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "0d120bac58f35c06",
+          "title": "How TechTrack helped Sophie start a digital career",
+          "url": "https://cddo.blog.gov.uk/2026/12/01/how-techtrack-helped-sophie-start-a-digital-career/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "ecafa9cb366ca6b8",
+          "title": "Burnham indicates DWP attack was AI-enabled and pledges ‘line in the sand’ for tech",
+          "url": "https://www.publictechnology.net/2026/12/01/news/burnham-indicates-dwp-attack-was-ai-enabled-and-pledges-line-in-the-sand-for-tech/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "391288ef51609f8e",
+          "title": "NHS not adopting everyday innovations says Science and Tech Committee",
+          "url": "https://www.ukauthority.com/articles/nhs-not-adopting-everyday-innovations-says-science-and-tech-committee",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "5327bdd1aac03517",
+          "title": "Decide minimum viable operations before AI-speed attacks hit",
+          "url": "https://www.ukauthority.com/articles/decide-minimum-viable-operations-before-ai-speed-attacks-hit",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "eedb82d495643517",
+          "title": "GDS award £45m ID contract",
+          "url": "https://www.ukauthority.com/articles/gds-award-45m-id-contract",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "e6d6cf3cd7f1093b",
+          "title": "Two million gigabit connections in Scotland",
+          "url": "https://www.ukauthority.com/articles/two-million-gigabit-connections-in-scotland",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "988b440513fa36d5",
+          "title": "Shrewsbury and Telford benefit from digital job planning",
+          "url": "https://www.ukauthority.com/articles/shrewsbury-and-telford-benefit-from-digital-job-planning",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "a11f0af094276c0d",
+          "title": "Youth justice platform gets board approval",
+          "url": "https://www.ukauthority.com/articles/youth-justice-platform-gets-board-approval",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-30"
+        },
+        {
+          "id": "6a4f53c7a1bd4d40",
+          "title": "London to test drone number plate trackers",
+          "url": "https://www.ukauthority.com/articles/london-to-test-drone-number-plate-trackers",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-30"
+        },
+        {
+          "id": "485e1304643142cb",
+          "title": "Join GDS and MHCLG to discuss regional digital",
+          "url": "https://www.ukauthority.com/articles/join-gds-and-mhclg-to-discuss-regional-digital",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-30"
+        },
+        {
+          "id": "f912d9991a095754",
+          "title": "New Troubles digital archive opens",
+          "url": "https://www.ukauthority.com/articles/new-troubles-digital-archive-opens",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_002",
+      "title": "Local government",
+      "summary": "Local government appears across recent links mostly through Community discussion, Procurement or market activity and Research or evidence activity in Local government and Central government.",
+      "primary_topic": "Local government",
+      "related_topics": [
+        "Data",
+        "Security",
+        "Procurement"
+      ],
+      "top_activity_types": [
+        "Community discussion",
+        "Procurement or market activity",
+        "Research or evidence"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Central government"
+      ],
+      "link_count": 33,
+      "source_count": 6,
+      "organisation_count": 6,
+      "links": [
+        {
+          "id": "0404dd42dc9e3695",
+          "title": "Lunch & learn: mindsets and models for public service reform",
+          "url": "https://www.newlocal.org.uk/events/lunch-learn-mindsets-and-models-for-public-service-reform/",
+          "source": "New Local",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "b3d159b9624c7d9e",
+          "title": "Academia faces threat from post-quantum cryptography",
+          "url": "https://www.ukauthority.com/articles/academia-faces-threat-from-post-quantum-cryptography",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "91e9549331330804",
+          "title": "Ransom payments banned",
+          "url": "https://www.ukauthority.com/articles/ransom-payments-banned",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "10d348666e705716",
+          "title": "DVLA hackathon to introduce young people to digital careers",
+          "url": "https://www.ukauthority.com/articles/dvla-hackathon-to-introduce-young-people-to-digital-careers",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "a36a7773591bd3eb",
+          "title": "Wales’ Hwb reboot goes live",
+          "url": "https://www.ukauthority.com/articles/wales-hwb-reboot-goes-live",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "26f9bdfb8fce57c9",
+          "title": "Looking back at three decades of Luton Council on the web",
+          "url": "https://luton.localgov.blog/2026/12/03/looking-back-at-three-decades-of-luton-council-on-the-web/",
+          "source": "Digital Luton",
+          "published_at": "2026-12-03",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "62beb7e0e96941c0",
+          "title": "✍️ The biggest risk for digital in LGR",
+          "url": "https://da.vebrig.gs/2026/12/03/%e2%9c%8d%ef%b8%8f-the-biggest-risk-for-digital-in-lgr/",
+          "source": "Dave Briggs",
+          "published_at": "2026-12-03",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "c16fc446a3869880",
+          "title": "Quantum threat to logins and signatures needs planning now",
+          "url": "https://www.ukauthority.com/articles/quantum-threat-to-logins-and-signatures-needs-planning-now",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "deef8cd87608d6ea",
+          "title": "Delivering, defending and building the right to know: lessons from around the world",
+          "url": "https://www.mysociety.org/2026/12/03/delivering-defending-and-building-the-right-to-know-lessons-from-around-the-world/",
+          "source": "mySociety",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "d0342fda938baf07",
+          "title": "From awareness to action: a year of building accessibility capability across MHCLG",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/03/from-awareness-to-action-a-year-of-building-accessibility-capability-across-mhclg/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "69006309b42e603b",
+          "title": "Home Office research assesses quantum threat",
+          "url": "https://www.ukauthority.com/articles/home-office-research-assesses-quantum-threat",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "c3e7a133950a7ec0",
+          "title": "EDITH AI breast screening trial underway",
+          "url": "https://www.ukauthority.com/articles/edith-ai-breast-screening-trial-underway",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "70861697c1a7f7b3",
+          "title": "Data in government team outlines AI readiness preparation",
+          "url": "https://www.ukauthority.com/articles/data-in-government-team-outlines-ai-readiness-preparation",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "c7dfaa8bfedbec6a",
+          "title": "Echocardiography request process digitised in Wrightington, Wigan and Leigh",
+          "url": "https://www.ukauthority.com/articles/echocardiography-request-process-digitised-in-wrightington-wigan-and-leigh",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "00dbd1339dd1beae",
+          "title": "Better transparency strengthens official audits",
+          "url": "https://www.mysociety.org/2026/12/02/better-transparency-strengthens-official-audits/",
+          "source": "mySociety",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "561fd80703df6c96",
+          "title": "What’s missing from AI transparency?",
+          "url": "https://www.mysociety.org/2026/12/02/whats-missing-from-ai-transparency/",
+          "source": "mySociety",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "41196301cbc79c1d",
+          "title": "PM launches new AI Cabinet Committee to protect UK citizens",
+          "url": "https://www.ukauthority.com/articles/pm-launches-new-ai-cabinet-committee-to-protect-uk-citizens",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "c1a35dddf22eddf7",
+          "title": "Catch Up: Resilience & Cyber4Good 2026",
+          "url": "https://www.ukauthority.com/articles/catch-up-resilience-cyber4good-2026",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "205eba6d1025ebea",
+          "title": "Home Office forced to reveal Fujitsu contract by FoI",
+          "url": "https://www.ukauthority.com/articles/home-office-forced-to-reveal-fujitsu-contract-by-foi",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "3d30c6d030a41ccd",
+          "title": "Equifax win DSIT One Login deal",
+          "url": "https://www.ukauthority.com/articles/equifax-win-dsit-one-login-deal",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "272c9e5414093bf4",
+          "title": "Oxfordshire and Esri lead planning hub",
+          "url": "https://www.ukauthority.com/articles/oxfordshire-and-esri-lead-planning-hub",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "d3c2e064d3454063",
+          "title": "Locating FixMyStreet reports by specific assets and reference numbers",
+          "url": "https://www.mysociety.org/2026/12/01/locating-fixmystreet-reports-by-specific-assets-and-reference-numbers/",
+          "source": "mySociety",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "59c4620ba23e89b6",
+          "title": "Are light touch contracts light enough?",
+          "url": "https://www.newlocal.org.uk/articles/are-light-touch-contracts-light-enough/",
+          "source": "New Local",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "7bbd2d4973785c40",
+          "title": "My week: curiosity, Copilot and Christmas cheer!",
+          "url": "https://luton.localgov.blog/2026/12/01/my-week-curiosity-copilot-and-christmas-cheer/",
+          "source": "Digital Luton",
+          "published_at": "2026-12-01",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "391288ef51609f8e",
+          "title": "NHS not adopting everyday innovations says Science and Tech Committee",
+          "url": "https://www.ukauthority.com/articles/nhs-not-adopting-everyday-innovations-says-science-and-tech-committee",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "5327bdd1aac03517",
+          "title": "Decide minimum viable operations before AI-speed attacks hit",
+          "url": "https://www.ukauthority.com/articles/decide-minimum-viable-operations-before-ai-speed-attacks-hit",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "eedb82d495643517",
+          "title": "GDS award £45m ID contract",
+          "url": "https://www.ukauthority.com/articles/gds-award-45m-id-contract",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "e6d6cf3cd7f1093b",
+          "title": "Two million gigabit connections in Scotland",
+          "url": "https://www.ukauthority.com/articles/two-million-gigabit-connections-in-scotland",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "988b440513fa36d5",
+          "title": "Shrewsbury and Telford benefit from digital job planning",
+          "url": "https://www.ukauthority.com/articles/shrewsbury-and-telford-benefit-from-digital-job-planning",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "a11f0af094276c0d",
+          "title": "Youth justice platform gets board approval",
+          "url": "https://www.ukauthority.com/articles/youth-justice-platform-gets-board-approval",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-30"
+        },
+        {
+          "id": "6a4f53c7a1bd4d40",
+          "title": "London to test drone number plate trackers",
+          "url": "https://www.ukauthority.com/articles/london-to-test-drone-number-plate-trackers",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-30"
+        },
+        {
+          "id": "485e1304643142cb",
+          "title": "Join GDS and MHCLG to discuss regional digital",
+          "url": "https://www.ukauthority.com/articles/join-gds-and-mhclg-to-discuss-regional-digital",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-30"
+        },
+        {
+          "id": "f912d9991a095754",
+          "title": "New Troubles digital archive opens",
+          "url": "https://www.ukauthority.com/articles/new-troubles-digital-archive-opens",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_003",
+      "title": "Procurement",
+      "summary": "Procurement appears across recent links mostly through Procurement or market activity, Capability or workforce and Community discussion activity in Supplier market and Local government.",
+      "primary_topic": "Procurement",
+      "related_topics": [
+        "Data",
+        "Local government",
+        "Workforce and capability"
+      ],
+      "top_activity_types": [
+        "Procurement or market activity",
+        "Capability or workforce",
+        "Community discussion"
+      ],
+      "top_contexts": [
+        "Supplier market",
+        "Local government"
+      ],
+      "link_count": 7,
+      "source_count": 6,
+      "organisation_count": 6,
+      "links": [
+        {
+          "id": "62beb7e0e96941c0",
+          "title": "✍️ The biggest risk for digital in LGR",
+          "url": "https://da.vebrig.gs/2026/12/03/%e2%9c%8d%ef%b8%8f-the-biggest-risk-for-digital-in-lgr/",
+          "source": "Dave Briggs",
+          "published_at": "2026-12-03",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "86fa6c7aef6a4780",
+          "title": "How apprentices are building digital careers while helping improve Defra&#039;s IT service",
+          "url": "https://defradigital.blog.gov.uk/2026/12/02/how-apprentices-are-building-digital-careers-while-helping-improve-defras-it-service/",
+          "source": "Defra digital, data, technology and security",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "205eba6d1025ebea",
+          "title": "Home Office forced to reveal Fujitsu contract by FoI",
+          "url": "https://www.ukauthority.com/articles/home-office-forced-to-reveal-fujitsu-contract-by-foi",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "0535234fc2015f6e",
+          "title": "Ministers ‘more satisfied’ with Capita’s efforts to fix pensions backlog",
+          "url": "https://www.publictechnology.net/2026/12/02/education-and-skills/ministers-more-satisfied-with-capitas-efforts-to-fix-pensions-backlog/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "0d120bac58f35c06",
+          "title": "How TechTrack helped Sophie start a digital career",
+          "url": "https://cddo.blog.gov.uk/2026/12/01/how-techtrack-helped-sophie-start-a-digital-career/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "59c4620ba23e89b6",
+          "title": "Are light touch contracts light enough?",
+          "url": "https://www.newlocal.org.uk/articles/are-light-touch-contracts-light-enough/",
+          "source": "New Local",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "eedb82d495643517",
+          "title": "GDS award £45m ID contract",
+          "url": "https://www.ukauthority.com/articles/gds-award-45m-id-contract",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-01"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_004",
+      "title": "Transformation",
+      "summary": "Transformation appears across recent links mostly through Community discussion, Capability or workforce and Delivery update activity in Local government and Professional practice.",
+      "primary_topic": "Transformation",
+      "related_topics": [
+        "Service design",
+        "Local government",
+        "Procurement"
+      ],
+      "top_activity_types": [
+        "Community discussion",
+        "Capability or workforce",
+        "Delivery update"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Professional practice"
+      ],
+      "link_count": 7,
+      "source_count": 6,
+      "organisation_count": 6,
+      "links": [
+        {
+          "id": "7a84039c695afaf5",
+          "title": "Service as hope through connection and community",
+          "url": "https://benholliday.com/2026/12/04/service-as-hope/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "0404dd42dc9e3695",
+          "title": "Lunch & learn: mindsets and models for public service reform",
+          "url": "https://www.newlocal.org.uk/events/lunch-learn-mindsets-and-models-for-public-service-reform/",
+          "source": "New Local",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "62beb7e0e96941c0",
+          "title": "✍️ The biggest risk for digital in LGR",
+          "url": "https://da.vebrig.gs/2026/12/03/%e2%9c%8d%ef%b8%8f-the-biggest-risk-for-digital-in-lgr/",
+          "source": "Dave Briggs",
+          "published_at": "2026-12-03",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "00dbd1339dd1beae",
+          "title": "Better transparency strengthens official audits",
+          "url": "https://www.mysociety.org/2026/12/02/better-transparency-strengthens-official-audits/",
+          "source": "mySociety",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "0d120bac58f35c06",
+          "title": "How TechTrack helped Sophie start a digital career",
+          "url": "https://cddo.blog.gov.uk/2026/12/01/how-techtrack-helped-sophie-start-a-digital-career/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "46a6409a8f2054ea",
+          "title": "Show and tell without switching screens: mashup slides and HTML prototypes",
+          "url": "https://www.dxw.com/2026/12/show-and-tell-without-switching-screens-mashup-slides-and-html-prototypes/",
+          "source": "dxw",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "74f0608fe52ab88a",
+          "title": "Sense-making rather than common sensing",
+          "url": "https://benholliday.com/2026/11/30/sense-making-rather-than-common-sensing/",
+          "source": "Ben Holliday",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_005",
+      "title": "Workforce and capability",
+      "summary": "Workforce and capability appears across recent links mostly through Capability or workforce, Procurement or market activity and Community discussion activity in Central government and Service delivery.",
+      "primary_topic": "Workforce and capability",
+      "related_topics": [
+        "Data",
+        "Procurement",
+        "Accessibility"
+      ],
+      "top_activity_types": [
+        "Capability or workforce",
+        "Procurement or market activity",
+        "Community discussion"
+      ],
+      "top_contexts": [
+        "Central government",
+        "Service delivery"
+      ],
+      "link_count": 6,
+      "source_count": 5,
+      "organisation_count": 5,
+      "links": [
+        {
+          "id": "d0342fda938baf07",
+          "title": "From awareness to action: a year of building accessibility capability across MHCLG",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/03/from-awareness-to-action-a-year-of-building-accessibility-capability-across-mhclg/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "86fa6c7aef6a4780",
+          "title": "How apprentices are building digital careers while helping improve Defra&#039;s IT service",
+          "url": "https://defradigital.blog.gov.uk/2026/12/02/how-apprentices-are-building-digital-careers-while-helping-improve-defras-it-service/",
+          "source": "Defra digital, data, technology and security",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "f10f36a211fbb9e6",
+          "title": "GDS seeks new director of GOV.UK and publishing",
+          "url": "https://www.publictechnology.net/2026/12/02/education-and-skills/gds-seeks-new-director-of-gov-uk-and-publishing/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "0535234fc2015f6e",
+          "title": "Ministers ‘more satisfied’ with Capita’s efforts to fix pensions backlog",
+          "url": "https://www.publictechnology.net/2026/12/02/education-and-skills/ministers-more-satisfied-with-capitas-efforts-to-fix-pensions-backlog/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-02"
+        },
+        {
+          "id": "0d120bac58f35c06",
+          "title": "How TechTrack helped Sophie start a digital career",
+          "url": "https://cddo.blog.gov.uk/2026/12/01/how-techtrack-helped-sophie-start-a-digital-career/",
+          "source": "Government Digital and Data",
+          "published_at": "2026-12-01"
+        },
+        {
+          "id": "c3d90e6a1afb2231",
+          "title": "Lessons from TransformGov Talks Cymru: Designing services with people, not for them",
+          "url": "https://www.transform.wales/blog/2026/tgt-cymru-designing-services-with-people/",
+          "source": "Transform Wales",
+          "published_at": "2026-11-30"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    },
+    {
+      "id": "signal_006",
+      "title": "Security",
+      "summary": "Security appears across recent links mostly through Community discussion, Procurement or market activity and Capability or workforce activity in Local government and Supplier market.",
+      "primary_topic": "Security",
+      "related_topics": [
+        "Local government",
+        "Data",
+        "Procurement"
+      ],
+      "top_activity_types": [
+        "Community discussion",
+        "Procurement or market activity",
+        "Capability or workforce"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Supplier market"
+      ],
+      "link_count": 6,
+      "source_count": 4,
+      "organisation_count": 4,
+      "links": [
+        {
+          "id": "b3d159b9624c7d9e",
+          "title": "Academia faces threat from post-quantum cryptography",
+          "url": "https://www.ukauthority.com/articles/academia-faces-threat-from-post-quantum-cryptography",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-04"
+        },
+        {
+          "id": "62beb7e0e96941c0",
+          "title": "✍️ The biggest risk for digital in LGR",
+          "url": "https://da.vebrig.gs/2026/12/03/%e2%9c%8d%ef%b8%8f-the-biggest-risk-for-digital-in-lgr/",
+          "source": "Dave Briggs",
+          "published_at": "2026-12-03",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "c16fc446a3869880",
+          "title": "Quantum threat to logins and signatures needs planning now",
+          "url": "https://www.ukauthority.com/articles/quantum-threat-to-logins-and-signatures-needs-planning-now",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "deef8cd87608d6ea",
+          "title": "Delivering, defending and building the right to know: lessons from around the world",
+          "url": "https://www.mysociety.org/2026/12/03/delivering-defending-and-building-the-right-to-know-lessons-from-around-the-world/",
+          "source": "mySociety",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "69006309b42e603b",
+          "title": "Home Office research assesses quantum threat",
+          "url": "https://www.ukauthority.com/articles/home-office-research-assesses-quantum-threat",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-03"
+        },
+        {
+          "id": "86fa6c7aef6a4780",
+          "title": "How apprentices are building digital careers while helping improve Defra&#039;s IT service",
+          "url": "https://defradigital.blog.gov.uk/2026/12/02/how-apprentices-are-building-digital-careers-while-helping-improve-defras-it-service/",
+          "source": "Defra digital, data, technology and security",
+          "published_at": "2026-12-02"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    }
+  ]
+}
