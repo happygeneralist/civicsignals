@@ -1,0 +1,1070 @@
+{
+  "period_start": "2026-12-12",
+  "period_end": "2026-12-18",
+  "generated_at": "2026-12-18T20:20:27.764Z",
+  "themes": [
+    {
+      "id": "data",
+      "topic": "Data",
+      "link_count": 31,
+      "source_count": 3,
+      "top_activity_types": [
+        "Procurement or market activity",
+        "Community discussion",
+        "Governance or assurance",
+        "Guidance or standards"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Service delivery",
+        "Supplier market",
+        "Central government"
+      ],
+      "links": [
+        {
+          "id": "7272ceb3ddea8600",
+          "title": "Are civil servants allowed to wear smart glasses?",
+          "url": "https://www.publictechnology.net/2026/12/18/defence-and-security/are-civil-servants-allowed-to-wear-smart-glasses/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "29cccce4377d2dd0",
+          "title": "Scottish NHS board fined £100k after lax security allowed breach of highly sensitive info",
+          "url": "https://www.publictechnology.net/2026/12/18/health-and-social-care/scottish-nhs-board-fined-100k-after-lax-security-allowed-breach-of-highly-sensitive-info/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "591bc6195b589ef8",
+          "title": "Edinburgh councillors call for civic digital sovereignty",
+          "url": "https://www.publictechnology.net/2026/12/18/communities-housing-and-planning/edinburgh-councillors-call-for-civic-digital-sovereignty/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "4da86964418028b6",
+          "title": "MoD launches competition for UK-controlled AI language models",
+          "url": "https://www.ukauthority.com/articles/mod-launches-competition-for-uk-controlled-ai-language-models",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "f67f3df09c422878",
+          "title": "NICE publishes CaRi-Heart guidance",
+          "url": "https://www.ukauthority.com/articles/nice-publishes-cari-heart-guidance",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "b6abbb7d2941c067",
+          "title": "Northamptonshire commissioner joins Police Digital Service board",
+          "url": "https://www.ukauthority.com/articles/northamptonshire-commissioner-joins-police-digital-service-board",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "955c8745df65cbc0",
+          "title": "Codiance contracted to support Charity Commission data transformation",
+          "url": "https://www.ukauthority.com/articles/codiance-contracted-to-support-charity-commission-data-transformation",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "8dd5ba01ec88bece",
+          "title": "Treasury denies £10bn ‘funding shortfall’ after break-up of DSIT",
+          "url": "https://www.publictechnology.net/2026/12/17/economics-and-finance/treasury-denies-10bn-funding-shortfall-after-break-up-of-dsit/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "713f98ae2129cee2",
+          "title": "UK third in global government AI readiness index",
+          "url": "https://www.ukauthority.com/articles/uk-third-in-global-government-ai-readiness-index",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "05d36ea867cd7d58",
+          "title": "AI-enabled attacks put recovery at the heart of resilience",
+          "url": "https://www.ukauthority.com/articles/ai-enabled-attacks-put-recovery-at-the-heart-of-resilience",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "7b0d2e1607e2c23b",
+          "title": "Online service cuts paperwork for bereaved families updating property records",
+          "url": "https://www.ukauthority.com/articles/online-service-cuts-paperwork-for-bereaved-families-updating-property-records",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "ba7a77f14a703010",
+          "title": "Manchester school pupils pitch smart city ideas to technology experts",
+          "url": "https://www.ukauthority.com/articles/manchester-school-pupils-pitch-smart-city-ideas-to-technology-experts",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "6c18f8127ed2a589",
+          "title": "AVT trial cuts clinician paperwork in Cardiff and Vale",
+          "url": "https://www.ukauthority.com/articles/avt-trial-cuts-clinician-paperwork-in-cardiff-and-vale",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "3075fb90a89558b8",
+          "title": "ODI creates Data Standards Hub to help ‘strengthen digital infrastructure and transform public services’",
+          "url": "https://www.publictechnology.net/2026/12/17/education-and-skills/odi-creates-data-standards-hub-to-help-strengthen-digital-infrastructure-and-transform-public-services/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "17c718cedbd8acb5",
+          "title": "Whitehall union preps legal challenge to DWP-Capita shared services mega-deal",
+          "url": "https://www.publictechnology.net/2026/12/17/business-and-industry/whitehall-union-preps-legal-challenge-to-dwp-capita-shared-services-mega-deal/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "5ed7670329286556",
+          "title": "Home Office reports ‘meaningful and measurable benefits’ after major Copilot trial",
+          "url": "https://www.publictechnology.net/2026/12/16/science-technology-and-research/home-office-reports-meaningful-and-measurable-benefits-after-major-copilot-trial/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "5c5a043a943b68fb",
+          "title": "Single Patient Record must be built as a trust project, says National Data Guardian",
+          "url": "https://www.ukauthority.com/articles/single-patient-record-must-be-built-as-a-trust-project-says-national-data-guardian",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "085945bcfea09720",
+          "title": "UPRN AI tool developed by Ordnance Survey and Lloyds",
+          "url": "https://www.ukauthority.com/articles/uprn-ai-tool-developed-by-ordnance-survey-and-lloyds",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "bfca652d14d154a3",
+          "title": "Delivery management expectations at DfE laid out",
+          "url": "https://www.ukauthority.com/articles/delivery-management-expectations-at-dfe-laid-out",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "acc2c967c5dbf125",
+          "title": "Public sector Microsoft partner sold",
+          "url": "https://www.ukauthority.com/articles/public-sector-microsoft-partner-sold",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "389f3b2b5180b2dc",
+          "title": "‘No final decisions’ on inclusion of talking therapy notes in NHS Single Patient Record",
+          "url": "https://www.publictechnology.net/2026/12/16/health-and-social-care/no-final-decisions-on-inclusion-of-talking-therapy-notes-in-nhs-single-patient-record/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "f78bce6a81cc94e1",
+          "title": "Parliamentarians call for new laws on children’s use of AI",
+          "url": "https://www.publictechnology.net/2026/12/16/society-and-welfare/parliamentarians-call-for-new-laws-on-childrens-use-of-ai/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "777dc74f65b01741",
+          "title": "NHS to ‘share vision’ for Palantir replacement and seek supplier input",
+          "url": "https://www.publictechnology.net/2026/12/15/health-and-social-care/nhs-to-share-vision-for-palantir-replacement-and-seek-supplier-input/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-15"
+        },
+        {
+          "id": "94b71b521323f33b",
+          "title": "IPPR calls for realist route to public sector digital sovereignty",
+          "url": "https://www.ukauthority.com/articles/ippr-calls-for-realist-route-to-public-sector-digital-sovereignty",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-15"
+        },
+        {
+          "id": "776ddf091b345bfc",
+          "title": "UK attributes cyber attack on energy infrastructure to Russia",
+          "url": "https://www.ukauthority.com/articles/uk-attributes-cyber-attack-on-energy-infrastructure-to-russia",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-15"
+        },
+        {
+          "id": "89ade8ecc57a4202",
+          "title": "AI governance framework for Welsh public services",
+          "url": "https://www.ukauthority.com/articles/ai-governance-framework-for-welsh-public-services",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-15"
+        },
+        {
+          "id": "aaeec35222c1a951",
+          "title": "NAO finds NHS trust digital records rollout not delivering full benefits",
+          "url": "https://www.ukauthority.com/articles/nao-finds-nhs-trust-digital-records-rollout-not-delivering-full-benefits",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        },
+        {
+          "id": "efa3364c940959dc",
+          "title": "Mayors get AI funding",
+          "url": "https://www.ukauthority.com/articles/mayors-get-ai-funding",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        },
+        {
+          "id": "eb2ae16788e7ffa0",
+          "title": "Scottish courts move to content based records",
+          "url": "https://www.ukauthority.com/articles/scottish-courts-move-to-content-based-records",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        },
+        {
+          "id": "2cbe8741ddfb3c2e",
+          "title": "AVT trial extended at North West ambulances",
+          "url": "https://www.ukauthority.com/articles/avt-trial-extended-at-north-west-ambulances",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "local-government",
+      "topic": "Local government",
+      "link_count": 25,
+      "source_count": 6,
+      "top_activity_types": [
+        "Community discussion",
+        "Governance or assurance",
+        "Guidance or standards",
+        "Procurement or market activity"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Service delivery",
+        "Public service reform",
+        "Supplier market"
+      ],
+      "links": [
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "591bc6195b589ef8",
+          "title": "Edinburgh councillors call for civic digital sovereignty",
+          "url": "https://www.publictechnology.net/2026/12/18/communities-housing-and-planning/edinburgh-councillors-call-for-civic-digital-sovereignty/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "4da86964418028b6",
+          "title": "MoD launches competition for UK-controlled AI language models",
+          "url": "https://www.ukauthority.com/articles/mod-launches-competition-for-uk-controlled-ai-language-models",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "f67f3df09c422878",
+          "title": "NICE publishes CaRi-Heart guidance",
+          "url": "https://www.ukauthority.com/articles/nice-publishes-cari-heart-guidance",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "b6abbb7d2941c067",
+          "title": "Northamptonshire commissioner joins Police Digital Service board",
+          "url": "https://www.ukauthority.com/articles/northamptonshire-commissioner-joins-police-digital-service-board",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "955c8745df65cbc0",
+          "title": "Codiance contracted to support Charity Commission data transformation",
+          "url": "https://www.ukauthority.com/articles/codiance-contracted-to-support-charity-commission-data-transformation",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "7f8a455fff07971c",
+          "title": "✍️ Local government’s digital progress",
+          "url": "https://da.vebrig.gs/2026/12/17/%e2%9c%8d%ef%b8%8f-local-governments-digital-progress/",
+          "source": "Dave Briggs",
+          "published_at": "2026-12-17",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "000ae082a36aa864",
+          "title": "How better information could help government make smarter technology decisions",
+          "url": "https://technology.blog.gov.uk/2026/12/17/how-better-information-could-help-government-make-smarter-technology-decisions/",
+          "source": "Technology in Government",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "713f98ae2129cee2",
+          "title": "UK third in global government AI readiness index",
+          "url": "https://www.ukauthority.com/articles/uk-third-in-global-government-ai-readiness-index",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "05d36ea867cd7d58",
+          "title": "AI-enabled attacks put recovery at the heart of resilience",
+          "url": "https://www.ukauthority.com/articles/ai-enabled-attacks-put-recovery-at-the-heart-of-resilience",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "7b0d2e1607e2c23b",
+          "title": "Online service cuts paperwork for bereaved families updating property records",
+          "url": "https://www.ukauthority.com/articles/online-service-cuts-paperwork-for-bereaved-families-updating-property-records",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "ba7a77f14a703010",
+          "title": "Manchester school pupils pitch smart city ideas to technology experts",
+          "url": "https://www.ukauthority.com/articles/manchester-school-pupils-pitch-smart-city-ideas-to-technology-experts",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "6c18f8127ed2a589",
+          "title": "AVT trial cuts clinician paperwork in Cardiff and Vale",
+          "url": "https://www.ukauthority.com/articles/avt-trial-cuts-clinician-paperwork-in-cardiff-and-vale",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "500a72dad13a5dd0",
+          "title": "Just Say No: Rolling Back on the Local Government Transparency Code",
+          "url": "https://www.mysociety.org/2026/12/16/just-say-no-rolling-back-on-the-local-government-transparency-code/",
+          "source": "mySociety",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "5c5a043a943b68fb",
+          "title": "Single Patient Record must be built as a trust project, says National Data Guardian",
+          "url": "https://www.ukauthority.com/articles/single-patient-record-must-be-built-as-a-trust-project-says-national-data-guardian",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "085945bcfea09720",
+          "title": "UPRN AI tool developed by Ordnance Survey and Lloyds",
+          "url": "https://www.ukauthority.com/articles/uprn-ai-tool-developed-by-ordnance-survey-and-lloyds",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "bfca652d14d154a3",
+          "title": "Delivery management expectations at DfE laid out",
+          "url": "https://www.ukauthority.com/articles/delivery-management-expectations-at-dfe-laid-out",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "acc2c967c5dbf125",
+          "title": "Public sector Microsoft partner sold",
+          "url": "https://www.ukauthority.com/articles/public-sector-microsoft-partner-sold",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "94b71b521323f33b",
+          "title": "IPPR calls for realist route to public sector digital sovereignty",
+          "url": "https://www.ukauthority.com/articles/ippr-calls-for-realist-route-to-public-sector-digital-sovereignty",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-15"
+        },
+        {
+          "id": "776ddf091b345bfc",
+          "title": "UK attributes cyber attack on energy infrastructure to Russia",
+          "url": "https://www.ukauthority.com/articles/uk-attributes-cyber-attack-on-energy-infrastructure-to-russia",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-15"
+        },
+        {
+          "id": "89ade8ecc57a4202",
+          "title": "AI governance framework for Welsh public services",
+          "url": "https://www.ukauthority.com/articles/ai-governance-framework-for-welsh-public-services",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-15"
+        },
+        {
+          "id": "aaeec35222c1a951",
+          "title": "NAO finds NHS trust digital records rollout not delivering full benefits",
+          "url": "https://www.ukauthority.com/articles/nao-finds-nhs-trust-digital-records-rollout-not-delivering-full-benefits",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        },
+        {
+          "id": "efa3364c940959dc",
+          "title": "Mayors get AI funding",
+          "url": "https://www.ukauthority.com/articles/mayors-get-ai-funding",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        },
+        {
+          "id": "eb2ae16788e7ffa0",
+          "title": "Scottish courts move to content based records",
+          "url": "https://www.ukauthority.com/articles/scottish-courts-move-to-content-based-records",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        },
+        {
+          "id": "2cbe8741ddfb3c2e",
+          "title": "AVT trial extended at North West ambulances",
+          "url": "https://www.ukauthority.com/articles/avt-trial-extended-at-north-west-ambulances",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "procurement",
+      "topic": "Procurement",
+      "link_count": 7,
+      "source_count": 5,
+      "top_activity_types": [
+        "Procurement or market activity",
+        "Governance or assurance",
+        "Community discussion",
+        "Delivery update"
+      ],
+      "top_contexts": [
+        "Supplier market",
+        "Service delivery",
+        "Local government",
+        "Public service reform"
+      ],
+      "links": [
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "efa5e59627aec8fd",
+          "title": "Why taking control of data can help government tackle legacy",
+          "url": "https://www.madetech.com/blog/why-taking-control-of-data-can-help-government-tackle-legacy/",
+          "source": "Made Tech Digital Service Delivery",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "955c8745df65cbc0",
+          "title": "Codiance contracted to support Charity Commission data transformation",
+          "url": "https://www.ukauthority.com/articles/codiance-contracted-to-support-charity-commission-data-transformation",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "000ae082a36aa864",
+          "title": "How better information could help government make smarter technology decisions",
+          "url": "https://technology.blog.gov.uk/2026/12/17/how-better-information-could-help-government-make-smarter-technology-decisions/",
+          "source": "Technology in Government",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "17c718cedbd8acb5",
+          "title": "Whitehall union preps legal challenge to DWP-Capita shared services mega-deal",
+          "url": "https://www.publictechnology.net/2026/12/17/business-and-industry/whitehall-union-preps-legal-challenge-to-dwp-capita-shared-services-mega-deal/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "777dc74f65b01741",
+          "title": "NHS to ‘share vision’ for Palantir replacement and seek supplier input",
+          "url": "https://www.publictechnology.net/2026/12/15/health-and-social-care/nhs-to-share-vision-for-palantir-replacement-and-seek-supplier-input/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-15"
+        },
+        {
+          "id": "89ade8ecc57a4202",
+          "title": "AI governance framework for Welsh public services",
+          "url": "https://www.ukauthority.com/articles/ai-governance-framework-for-welsh-public-services",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "topic": "Transformation",
+      "link_count": 7,
+      "source_count": 5,
+      "top_activity_types": [
+        "Community discussion",
+        "Procurement or market activity",
+        "Capability or workforce",
+        "Delivery update"
+      ],
+      "top_contexts": [
+        "Professional practice",
+        "Public service reform",
+        "Local government",
+        "Service delivery"
+      ],
+      "links": [
+        {
+          "id": "8f4cbf5ba231acfa",
+          "title": "AI. Innovation. Revolution. by Simon Sear",
+          "url": "https://blog.scottlogic.com/2026/12/18/ai-innovation-revolution.html",
+          "source": "Scott Logic Blog",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "955c8745df65cbc0",
+          "title": "Codiance contracted to support Charity Commission data transformation",
+          "url": "https://www.ukauthority.com/articles/codiance-contracted-to-support-charity-commission-data-transformation",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "7f8a455fff07971c",
+          "title": "✍️ Local government’s digital progress",
+          "url": "https://da.vebrig.gs/2026/12/17/%e2%9c%8d%ef%b8%8f-local-governments-digital-progress/",
+          "source": "Dave Briggs",
+          "published_at": "2026-12-17",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "d3ce5462761ebcd8",
+          "title": "Framing the problem of AI agents",
+          "url": "https://benholliday.com/2026/12/16/framing-the-problem-of-ai-agents/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "49ade151721a001d",
+          "title": "Red ink, in capitals",
+          "url": "https://benholliday.com/2026/12/14/assumption-stamp/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-14"
+        },
+        {
+          "id": "287dd16692b0f2f7",
+          "title": "A shift for service design?",
+          "url": "https://benholliday.com/2026/12/14/a-shift-for-service-design/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "workforce-and-capability",
+      "topic": "Workforce and capability",
+      "link_count": 5,
+      "source_count": 5,
+      "top_activity_types": [
+        "Capability or workforce",
+        "Community discussion",
+        "Delivery update",
+        "Guidance or standards"
+      ],
+      "top_contexts": [
+        "Service delivery",
+        "Central government",
+        "Cross-government platforms",
+        "Public service reform"
+      ],
+      "links": [
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "3075fb90a89558b8",
+          "title": "ODI creates Data Standards Hub to help ‘strengthen digital infrastructure and transform public services’",
+          "url": "https://www.publictechnology.net/2026/12/17/education-and-skills/odi-creates-data-standards-hub-to-help-strengthen-digital-infrastructure-and-transform-public-services/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "97b982916e7c3be1",
+          "title": "Making difficult processes easier, one service at a time",
+          "url": "https://gds.blog.gov.uk/2026/12/16/making-difficult-processes-easier-one-service-at-a-time/",
+          "source": "Government Digital Service Blog",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "bfca652d14d154a3",
+          "title": "Delivery management expectations at DfE laid out",
+          "url": "https://www.ukauthority.com/articles/delivery-management-expectations-at-dfe-laid-out",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "0134f741695d0842",
+          "title": "Everything that hasn't changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "source": "Will Larson",
+          "published_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-and-automation",
+      "topic": "AI and automation",
+      "link_count": 4,
+      "source_count": 4,
+      "top_activity_types": [
+        "Capability or workforce",
+        "Community discussion",
+        "Guidance or standards",
+        "Policy or strategy"
+      ],
+      "top_contexts": [
+        "Cross-government platforms",
+        "Central government",
+        "Public service reform",
+        "Service delivery"
+      ],
+      "links": [
+        {
+          "id": "8f4cbf5ba231acfa",
+          "title": "AI. Innovation. Revolution. by Simon Sear",
+          "url": "https://blog.scottlogic.com/2026/12/18/ai-innovation-revolution.html",
+          "source": "Scott Logic Blog",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "5ed7670329286556",
+          "title": "Home Office reports ‘meaningful and measurable benefits’ after major Copilot trial",
+          "url": "https://www.publictechnology.net/2026/12/16/science-technology-and-research/home-office-reports-meaningful-and-measurable-benefits-after-major-copilot-trial/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "0134f741695d0842",
+          "title": "Everything that hasn't changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "source": "Will Larson",
+          "published_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "topic": "Policy",
+      "link_count": 4,
+      "source_count": 3,
+      "top_activity_types": [
+        "Community discussion",
+        "Policy or strategy",
+        "Capability or workforce",
+        "Delivery update"
+      ],
+      "top_contexts": [
+        "Service delivery",
+        "Central government",
+        "Cross-government platforms",
+        "Public service reform"
+      ],
+      "links": [
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "da1f418603ba1ed3",
+          "title": "Testing digital driving licences with verification providers",
+          "url": "https://gds.blog.gov.uk/2026/12/16/testing-digital-driving-licences-with-verification-providers/",
+          "source": "Government Digital Service Blog",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "97b982916e7c3be1",
+          "title": "Making difficult processes easier, one service at a time",
+          "url": "https://gds.blog.gov.uk/2026/12/16/making-difficult-processes-easier-one-service-at-a-time/",
+          "source": "Government Digital Service Blog",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "0134f741695d0842",
+          "title": "Everything that hasn't changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "source": "Will Larson",
+          "published_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "topic": "Research",
+      "link_count": 4,
+      "source_count": 2,
+      "top_activity_types": [
+        "Community discussion",
+        "Research or evidence",
+        "Governance or assurance",
+        "Guidance or standards"
+      ],
+      "top_contexts": [
+        "Professional practice",
+        "Central government",
+        "Local government",
+        "Public service reform"
+      ],
+      "links": [
+        {
+          "id": "000ae082a36aa864",
+          "title": "How better information could help government make smarter technology decisions",
+          "url": "https://technology.blog.gov.uk/2026/12/17/how-better-information-could-help-government-make-smarter-technology-decisions/",
+          "source": "Technology in Government",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "4c60aeeedff4aa8b",
+          "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+          "url": "https://www.producttalk.org/where-discovery-starts-discussion-guide/",
+          "source": "Product Talk — Teresa Torres",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "5a9ade07e5bd3c8a",
+          "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+          "url": "https://www.producttalk.org/where-discovery-starts/",
+          "source": "Product Talk — Teresa Torres",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "8ef85690a1867fa7",
+          "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+          "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille/",
+          "source": "Product Talk — Teresa Torres",
+          "published_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "service-design",
+      "topic": "Service design",
+      "link_count": 4,
+      "source_count": 2,
+      "top_activity_types": [
+        "Community discussion",
+        "Delivery update",
+        "Guidance or standards",
+        "Policy or strategy"
+      ],
+      "top_contexts": [
+        "Professional practice",
+        "Service delivery",
+        "Central government",
+        "Public service reform"
+      ],
+      "links": [
+        {
+          "id": "da1f418603ba1ed3",
+          "title": "Testing digital driving licences with verification providers",
+          "url": "https://gds.blog.gov.uk/2026/12/16/testing-digital-driving-licences-with-verification-providers/",
+          "source": "Government Digital Service Blog",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "d3ce5462761ebcd8",
+          "title": "Framing the problem of AI agents",
+          "url": "https://benholliday.com/2026/12/16/framing-the-problem-of-ai-agents/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-16"
+        },
+        {
+          "id": "49ade151721a001d",
+          "title": "Red ink, in capitals",
+          "url": "https://benholliday.com/2026/12/14/assumption-stamp/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-14"
+        },
+        {
+          "id": "287dd16692b0f2f7",
+          "title": "A shift for service design?",
+          "url": "https://benholliday.com/2026/12/14/a-shift-for-service-design/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "accessibility",
+      "topic": "Accessibility",
+      "link_count": 3,
+      "source_count": 2,
+      "top_activity_types": [
+        "Community discussion",
+        "Research or evidence"
+      ],
+      "top_contexts": [
+        "Central government",
+        "Professional practice"
+      ],
+      "links": [
+        {
+          "id": "7272ceb3ddea8600",
+          "title": "Are civil servants allowed to wear smart glasses?",
+          "url": "https://www.publictechnology.net/2026/12/18/defence-and-security/are-civil-servants-allowed-to-wear-smart-glasses/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "76e2541d736b5d9e",
+          "title": "A Festive Link Spectacular!",
+          "url": "https://digitalbydefault.com/2026/12/16/a-festive-link-spectacular/",
+          "source": "Digital by Default",
+          "published_at": "2026-12-16",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "5ed7670329286556",
+          "title": "Home Office reports ‘meaningful and measurable benefits’ after major Copilot trial",
+          "url": "https://www.publictechnology.net/2026/12/16/science-technology-and-research/home-office-reports-meaningful-and-measurable-benefits-after-major-copilot-trial/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "topic": "Funding",
+      "link_count": 3,
+      "source_count": 3,
+      "top_activity_types": [
+        "Capability or workforce",
+        "Community discussion",
+        "Delivery update",
+        "Governance or assurance"
+      ],
+      "top_contexts": [
+        "Central government",
+        "Local government",
+        "Cross-government platforms",
+        "Public service reform"
+      ],
+      "links": [
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "8dd5ba01ec88bece",
+          "title": "Treasury denies £10bn ‘funding shortfall’ after break-up of DSIT",
+          "url": "https://www.publictechnology.net/2026/12/17/economics-and-finance/treasury-denies-10bn-funding-shortfall-after-break-up-of-dsit/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "efa3364c940959dc",
+          "title": "Mayors get AI funding",
+          "url": "https://www.ukauthority.com/articles/mayors-get-ai-funding",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "topic": "Standards",
+      "link_count": 3,
+      "source_count": 3,
+      "top_activity_types": [
+        "Guidance or standards",
+        "Capability or workforce",
+        "Delivery update",
+        "Community discussion"
+      ],
+      "top_contexts": [
+        "Service delivery",
+        "Standards and assurance",
+        "Cross-government platforms",
+        "Local government"
+      ],
+      "links": [
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        },
+        {
+          "id": "3075fb90a89558b8",
+          "title": "ODI creates Data Standards Hub to help ‘strengthen digital infrastructure and transform public services’",
+          "url": "https://www.publictechnology.net/2026/12/17/education-and-skills/odi-creates-data-standards-hub-to-help-strengthen-digital-infrastructure-and-transform-public-services/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-17"
+        },
+        {
+          "id": "aaeec35222c1a951",
+          "title": "NAO finds NHS trust digital records rollout not delivering full benefits",
+          "url": "https://www.ukauthority.com/articles/nao-finds-nhs-trust-digital-records-rollout-not-delivering-full-benefits",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "content-design",
+      "topic": "Content design",
+      "link_count": 1,
+      "source_count": 1,
+      "top_activity_types": [
+        "Capability or workforce",
+        "Community discussion",
+        "Delivery update",
+        "Governance or assurance"
+      ],
+      "top_contexts": [
+        "Central government",
+        "Cross-government platforms",
+        "Local government",
+        "Public service reform"
+      ],
+      "links": [
+        {
+          "id": "430ba42d2a12f2ae",
+          "title": "Digital Planning in 2026: a year of standards, data and smarter tools for planners",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/12/18/digital-planning-in-2026-a-year-of-standards-data-and-smarter-tools-for-planners/",
+          "source": "MHCLG Digital",
+          "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "topic": "Delivery",
+      "link_count": 1,
+      "source_count": 1,
+      "top_activity_types": [
+        "Capability or workforce",
+        "Delivery update"
+      ],
+      "top_contexts": [
+        "Central government",
+        "Local government",
+        "Professional practice",
+        "Service delivery"
+      ],
+      "links": [
+        {
+          "id": "bfca652d14d154a3",
+          "title": "Delivery management expectations at DfE laid out",
+          "url": "https://www.ukauthority.com/articles/delivery-management-expectations-at-dfe-laid-out",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "topic": "Design",
+      "link_count": 1,
+      "source_count": 1,
+      "top_activity_types": [],
+      "top_contexts": [
+        "Cross-government platforms",
+        "Professional practice",
+        "Public service reform",
+        "Supplier market"
+      ],
+      "links": [
+        {
+          "id": "8f4cbf5ba231acfa",
+          "title": "AI. Innovation. Revolution. by Simon Sear",
+          "url": "https://blog.scottlogic.com/2026/12/18/ai-innovation-revolution.html",
+          "source": "Scott Logic Blog",
+          "published_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "topic": "Governance",
+      "link_count": 1,
+      "source_count": 1,
+      "top_activity_types": [
+        "Governance or assurance",
+        "Procurement or market activity"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Public service reform",
+        "Service delivery",
+        "Supplier market"
+      ],
+      "links": [
+        {
+          "id": "89ade8ecc57a4202",
+          "title": "AI governance framework for Welsh public services",
+          "url": "https://www.ukauthority.com/articles/ai-governance-framework-for-welsh-public-services",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "product-management",
+      "topic": "Product management",
+      "link_count": 1,
+      "source_count": 1,
+      "top_activity_types": [
+        "Capability or workforce",
+        "Community discussion",
+        "Guidance or standards",
+        "Policy or strategy"
+      ],
+      "top_contexts": [
+        "Cross-government platforms",
+        "Service delivery"
+      ],
+      "links": [
+        {
+          "id": "0134f741695d0842",
+          "title": "Everything that hasn't changed",
+          "url": "https://lethain.com/everything-that-hasnt-changed/",
+          "source": "Will Larson",
+          "published_at": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
