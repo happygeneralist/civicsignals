@@ -1,0 +1,92 @@
+{
+  "period_start": "2026-12-19",
+  "period_end": "2026-12-25",
+  "generated_at": "2026-12-25T21:07:51.364Z",
+  "provider": "rules_fallback",
+  "generation_diagnostics": {
+    "requested_provider": "gemini",
+    "provider_used": "rules_fallback",
+    "status": "fallback",
+    "model": "gemini-2.5-flash",
+    "attempts": 1,
+    "failure_category": "client_error",
+    "http_status": 404
+  },
+  "signals": [
+    {
+      "id": "signal_001",
+      "title": "Workforce and capability",
+      "summary": "Workforce and capability appears across recent links mostly through Capability or workforce, Delivery update and Governance or assurance activity in Local government and Service delivery.",
+      "primary_topic": "Workforce and capability",
+      "related_topics": [
+        "Data",
+        "Local government",
+        "Delivery"
+      ],
+      "top_activity_types": [
+        "Capability or workforce",
+        "Delivery update",
+        "Governance or assurance"
+      ],
+      "top_contexts": [
+        "Local government",
+        "Service delivery"
+      ],
+      "link_count": 7,
+      "source_count": 3,
+      "organisation_count": 3,
+      "links": [
+        {
+          "id": "c982e9fb61e5fa83",
+          "title": "£1m revs and benefit opportunity in Luton",
+          "url": "https://www.ukauthority.com/articles/1m-revs-and-benefit-opportunity-in-luton",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-23"
+        },
+        {
+          "id": "220356ba13ff87b5",
+          "title": "Government workforce plan pushed back to better account for AI and tech impact",
+          "url": "https://www.publictechnology.net/2026/12/23/education-and-skills/government-workforce-plan-pushed-back-to-better-account-for-ai-and-tech-impact/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-23"
+        },
+        {
+          "id": "b2d921d76131e7d4",
+          "title": "GDS starts hunt for government chief technology officer",
+          "url": "https://www.publictechnology.net/2026/12/23/education-and-skills/gds-starts-hunt-for-next-chief-technology-officer/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-23"
+        },
+        {
+          "id": "59829ca778416615",
+          "title": "NHS staff not ready for AI",
+          "url": "https://www.ukauthority.com/articles/nhs-staff-not-ready-for-ai",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-22"
+        },
+        {
+          "id": "e3e4d284d07b838e",
+          "title": "Leadership development collaboration launched",
+          "url": "https://www.ukauthority.com/articles/leadership-development-collaboration-launched",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-21"
+        },
+        {
+          "id": "c3921974062a12b0",
+          "title": "Civil Nuclear Constabulary cyber specialists recruitment drive",
+          "url": "https://www.ukauthority.com/articles/civil-nuclear-constabulary-cyber-specialists-recruitment-drive",
+          "source": "UKAuthority Local Digital",
+          "published_at": "2026-12-21"
+        },
+        {
+          "id": "a22f4254fee325ef",
+          "title": "2026 in review.",
+          "url": "https://lethain.com/2026-in-review/",
+          "source": "Will Larson",
+          "published_at": "2026-12-20"
+        }
+      ],
+      "generation_note": "Gemini enhancement failed; using rules-based fallback."
+    }
+  ]
+}
