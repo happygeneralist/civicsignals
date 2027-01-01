@@ -1,0 +1,14 @@
+{
+  "period_start": "2026-12-26",
+  "period_end": "2027-01-01",
+  "generated_at": "2027-01-01T21:58:57.034Z",
+  "provider": "gemini",
+  "generation_diagnostics": {
+    "requested_provider": "gemini",
+    "provider_used": "gemini",
+    "status": "succeeded",
+    "model": "gemini-2.5-flash",
+    "attempts": 0
+  },
+  "signals": []
+}

@@ -1,0 +1,166 @@
+{
+  "period_start": "2026-12-26",
+  "period_end": "2027-01-01",
+  "generated_at": "2027-01-01T21:58:57.041Z",
+  "themes": [
+    {
+      "id": "data",
+      "topic": "Data",
+      "link_count": 5,
+      "source_count": 1,
+      "top_activity_types": [
+        "Capability or workforce"
+      ],
+      "top_contexts": [
+        "Central government",
+        "Public service reform",
+        "Service delivery"
+      ],
+      "links": [
+        {
+          "id": "2424459866d64935",
+          "title": "The five (non-AI) trends that will define public sector tech in 2027",
+          "url": "https://www.publictechnology.net/2026/12/31/government-and-politics/the-five-non-ai-trends-that-will-define-public-sector-tech-in-2027/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-31"
+        },
+        {
+          "id": "0dd5ed33eeae38ed",
+          "title": "HMRC chief targets ‘reimagining services’ with digital and AI next year",
+          "url": "https://www.publictechnology.net/2026/12/30/economics-and-finance/hmrc-chief-targets-reimagining-services-with-digital-and-ai-next-year/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-30"
+        },
+        {
+          "id": "ef28e3e6336898ce",
+          "title": "MoJ head looks to take ministry’s AI work across government",
+          "url": "https://www.publictechnology.net/2026/12/30/public-order-justice-and-rights/moj-head-looks-to-take-ministrys-ai-work-across-government/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-30"
+        },
+        {
+          "id": "ff86445bd30cfa19",
+          "title": "DCMS chief: ‘Our biggest challenge is delivering our agenda while also transforming our new organisation’",
+          "url": "https://www.publictechnology.net/2026/12/29/culture-media-and-sport/dcms-chief-our-biggest-challenge-is-delivering-our-agenda-while-also-transforming-our-new-organisation/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-29"
+        },
+        {
+          "id": "111947326eaacd0c",
+          "title": "ONS head reflects on ‘a challenging year with difficult decisions’",
+          "url": "https://www.publictechnology.net/2026/12/29/education-and-skills/ons-head-reflects-on-a-challenging-year-with-difficult-decisions/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "topic": "Transformation",
+      "link_count": 3,
+      "source_count": 2,
+      "top_activity_types": [
+        "Capability or workforce",
+        "Community discussion"
+      ],
+      "top_contexts": [
+        "Public service reform",
+        "Central government",
+        "Professional practice",
+        "Service delivery"
+      ],
+      "links": [
+        {
+          "id": "0dd5ed33eeae38ed",
+          "title": "HMRC chief targets ‘reimagining services’ with digital and AI next year",
+          "url": "https://www.publictechnology.net/2026/12/30/economics-and-finance/hmrc-chief-targets-reimagining-services-with-digital-and-ai-next-year/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-30"
+        },
+        {
+          "id": "111947326eaacd0c",
+          "title": "ONS head reflects on ‘a challenging year with difficult decisions’",
+          "url": "https://www.publictechnology.net/2026/12/29/education-and-skills/ons-head-reflects-on-a-challenging-year-with-difficult-decisions/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-29"
+        },
+        {
+          "id": "21b5975d32bb073a",
+          "title": "2026 wrapped",
+          "url": "https://benholliday.com/2026/12/28/2026-wrapped/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "service-design",
+      "topic": "Service design",
+      "link_count": 2,
+      "source_count": 2,
+      "top_activity_types": [
+        "Community discussion"
+      ],
+      "top_contexts": [
+        "Professional practice"
+      ],
+      "links": [
+        {
+          "id": "9bd0ce5bd4a3131b",
+          "title": "Weeknotes: Nov - Dec 2026",
+          "url": "https://www.marthaedwards.ca/weeknotes-nov-dec-2026/",
+          "source": "Martha Edwards",
+          "published_at": "2026-12-31",
+          "source_type": "weeknote"
+        },
+        {
+          "id": "21b5975d32bb073a",
+          "title": "2026 wrapped",
+          "url": "https://benholliday.com/2026/12/28/2026-wrapped/",
+          "source": "Ben Holliday",
+          "published_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "ai-and-automation",
+      "topic": "AI and automation",
+      "link_count": 1,
+      "source_count": 1,
+      "top_activity_types": [],
+      "top_contexts": [
+        "Central government"
+      ],
+      "links": [
+        {
+          "id": "ef28e3e6336898ce",
+          "title": "MoJ head looks to take ministry’s AI work across government",
+          "url": "https://www.publictechnology.net/2026/12/30/public-order-justice-and-rights/moj-head-looks-to-take-ministrys-ai-work-across-government/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "workforce-and-capability",
+      "topic": "Workforce and capability",
+      "link_count": 1,
+      "source_count": 1,
+      "top_activity_types": [
+        "Capability or workforce"
+      ],
+      "top_contexts": [
+        "Public service reform"
+      ],
+      "links": [
+        {
+          "id": "111947326eaacd0c",
+          "title": "ONS head reflects on ‘a challenging year with difficult decisions’",
+          "url": "https://www.publictechnology.net/2026/12/29/education-and-skills/ons-head-reflects-on-a-challenging-year-with-difficult-decisions/",
+          "source": "PublicTechnology",
+          "published_at": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
